@@ -52,8 +52,8 @@ For the same undelivered order, the return check can respond in three ways.
 Some shared prompts, including the request for an issue description, show multiple languages together.
 
 ## Architecture
+![SupportSaathi Architecture](./architecture.svg)
 
-![WhatsApp exchanges messages with the Kipps agent, which updates Contacts, hands chats to the Inbox and calls n8n. The backend connects to Sheets and Gemini.](docs/architecture.svg)
 
 A single authenticated webhook receives requests from Kipps. The n8n **Request Router** reads `action`. For order operations, n8n looks up the order and compares the submitted phone number with the order record before routing the operation. A failed match leads to a verification message.
 
