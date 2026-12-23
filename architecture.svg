@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="480" viewBox="0 0 1080 480" role="img" aria-labelledby="title desc">
+  <title id="title">SupportSaathi architecture</title>
+  <desc id="desc">The customer talks to the Kipps WhatsApp Agent. It updates Kipps Contacts, hands conversations to staff in the Inbox and calls n8n. n8n uses Google Sheets for records and Gemini for questions. Responses return to WhatsApp.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#526882"/></marker>
+    <style>text{font-family:Arial,sans-serif;fill:#132e47;text-anchor:middle;font-size:19px}.head{font-size:22px;font-weight:bold}.label{font-size:16px;fill:#38556b}.line{stroke:#526882;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.both{marker-start:url(#arrow)}</style>
+  </defs>
+  <rect width="1080" height="480" rx="18" fill="#f5f8fb"/>
+  <rect x="242" y="18" width="335" height="444" rx="18" fill="#d9f4ed"/>
+  <rect x="636" y="18" width="422" height="444" rx="18" fill="#e2ecfc"/>
+  <text class="head" x="410" y="57">Kipps.AI</text>
+  <text class="head" x="847" y="57">Support backend</text>
+  <g fill="white" stroke="#acc2ce">
+    <rect x="20" y="102" width="165" height="114" rx="12"/>
+    <rect x="266" y="94" width="287" height="130" rx="12"/>
+    <rect x="266" y="275" width="287" height="75" rx="12"/>
+    <rect x="266" y="370" width="287" height="75" rx="12"/>
+    <rect x="657" y="94" width="380" height="130" rx="12"/>
+    <rect x="657" y="305" width="205" height="125" rx="12"/>
+    <rect x="879" y="305" width="158" height="125" rx="12"/>
+  </g>
+  <path class="line both" d="M186 159H265"/>
+  <path class="line" d="M554 134H656"/><path class="line" d="M656 186H554"/>
+  <text x="605" y="120" class="label">POST</text><text x="605" y="210" class="label">JSON</text>
+  <path class="line" d="M410 225V274"/><path class="line" d="M299 225V249H221V408H265"/>
+  <path class="line both" d="M760 225V304"/><path class="line both" d="M958 225V304"/>
+  <text x="102" y="152" class="head">Customer</text><text x="102" y="181">WhatsApp</text>
+  <text x="410" y="136" class="head">WhatsApp Agent</text><text x="410" y="168">Menus, forms, replies</text><text x="410" y="195">Language and follow-up</text>
+  <text x="410" y="305" class="head">Contacts / CMS</text><text x="410" y="332">Fields, tags, ticket ID</text>
+  <text x="410" y="400" class="head">Inbox</text><text x="410" y="427">Manual handoff to staff</text>
+  <text x="847" y="136" class="head">n8n workflow</text><text x="847" y="168">Route requests and check orders</text><text x="847" y="195">Create and assign tickets</text>
+  <text x="760" y="346" class="head">Google Sheets</text><text x="760" y="377">Orders, tickets</text><text x="760" y="403">and support team</text>
+  <text x="958" y="346" class="head">Gemini</text><text x="958" y="377">Customer</text><text x="958" y="403">questions</text>
+</svg>
