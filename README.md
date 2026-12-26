@@ -1,5 +1,11 @@
 # SupportSaathi
 
+## 🎥 Project Demo
+
+[![SupportSaathi Demo](https://img.youtube.com/vi/gyy17DV3iQw/hqdefault.jpg)](https://youtu.be/gyy17DV3iQw)
+
+▶️ **[Watch the Full Project Demo on YouTube](https://youtu.be/gyy17DV3iQw)**
+
 **Multilingual WhatsApp support for online orders**  
 Kipps.AI Agentic AI Hackathon · Season 2 · Customer Support  
 Built by Saurabh Kumar
